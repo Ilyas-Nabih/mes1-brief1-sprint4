@@ -1,0 +1,1 @@
+-- Mise en situation : écrire vos requêtes ci-dessous.
